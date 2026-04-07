@@ -1,0 +1,279 @@
+@charset "UTF-8";
+/* 页面基础样式设置 */
+* { /* 选择页面所有元素 */
+    padding: 0px; /* 设置内边距为0px */
+    margin: 0px; /* 设置外边距为0px */
+}
+
+ul li { /* 选择所有列表项 */
+    list-style: none; /* 清除列表项默认样式 */
+}
+
+a { /* 选择所有的超链接 */
+    text-decoration: none; /* 清除超链接默认的文本装饰 */
+}
+
+img { /* 选择所有的图片 */
+    border: none; /* 设置无边框 */
+}
+
+body { /* 选择body */
+    width: 1000px; /* 设置页面整体宽度为1000px */
+    margin: 0 auto; /* 设置页面居中显示 */
+    font-size: 13px; /* 设置字体大小为13px */
+    color: #333; /* 设置文本颜色 */
+    background: #F2EFFF; /* 设置背景颜色 */
+}
+
+.fgx { /* 定义分割线类fgx */
+    border-bottom: 1px solid #CCC; /* 设置底部边框线 */
+}
+
+.text-red { /* 定义红色文本类text-red */
+    color: red !important; /* 设置文本颜色为红色 */
+}
+
+.text-blue { /* 定义蓝色文本类text-blue */
+    color: blue !important; /* 设置文本颜色为蓝色 */
+}
+.text-center { /* 定义文本居中类text-center */
+    text-align: center !important; /* 设置文本居中对齐 */
+}
+.text-right { /* 定义文本居右类text-right */
+    text-align: right !important; /* 设置文本居右对齐 */
+}
+.bold { /* 定义文本加粗类bold */
+    font-weight: bold !important; /* 设置文本加粗显示 */
+}
+
+/* 页面总体布局样式设置 */
+#header { /* 选择页面头部 */
+    height: 150px; /* 设置高度为150px */
+    line-height: 150px; /* 设置行高为150px */
+    background: url(../imgs/header.jpg) no-repeat; /* 设置背景图片 */
+    font-size: 36px; /* 设置字体大小为36px */
+    text-align: center; /* 设置文本对齐方式为居中对齐 */
+    color: #EEE; /* 设置文本颜色 */
+}
+
+#main { /* 选择页面主体 */
+    padding: 5px 0px; /* 设置上下内边距5px */
+    display: flex; /* 设置弹性布局 */
+}
+#main h1 { /* 选择页面主体中的一级标题 */
+    height: 34px; /* 设置高度为34px */
+    line-height: 34px; /* 设置行高为34px */
+    text-indent: 28px; /* 设置文本缩进28px */
+    font-size: 16px; /* 设置字体大小为16px */
+    color: #EEE; /*设置字体颜色*/
+    background: #2a91d3 url(../imgs/arrow.jpg) no-repeat 10px 7px; /* 设置背景颜色和图片 */
+    border-bottom: 1px solid #C0C0C0; /* 设置底部边框线 */
+}
+#left, #right { /* 选择页面主体左侧和右侧部分 */
+    min-height: 500px; /* 设置最小高度为500px */
+    border: 1px solid #56ABD3; /* 设置边框 */
+    background: #FFF; /* 设置背景颜色 */
+}
+#left { /* 选择页面主体左侧部分 */
+    width: 200px; /* 设置宽度为200px */
+    margin-right: 5px; /* 设置右侧外边距为5px */
+}
+
+#right { /* 选择页面主体右侧部分 */
+    flex: 1; /* 设置其占满剩余空间 */
+}
+
+#left-area, #right-area { /* 选择页面主体左右两侧内容区域 */
+    padding: 8px; /* 设置内边距为8px */
+}
+
+#footer { /* 选择页面底部 */
+    height: 76px; /* 设置高度为76px */
+    line-height: 76px; /* 设置行高为76px */
+    text-align: center; /* 设置文本对齐方式为居中对齐 */
+    color: #EEE; /* 设置文本颜色 */
+    background: url(../imgs/footer.jpg); /* 设置背景图片 */
+}
+
+/* 左侧区域导航菜单样式设置 */
+#left-nav ul li a { /* 选择列表项中的超链接 */
+    display: block; /* 转换为块级元素 */
+    height: 35px; /* 设置高度为35px */
+    line-height: 35px; /* 设置行高为35px */
+    color: #00C; /* 设置链接文本颜色 */
+    font-size: 14px; /* 设置链接文本字体大小 */
+    font-weight: bold; /* 设置链接文本加粗 */
+    border-bottom: 2px solid #DEE; /* 设置底部边框 */
+    text-indent: 32px; /* 设置链接文本缩进32px */
+    background: url(../imgs/smallarrow.png) no-repeat 8px 50%; /* 设置背景图片 */
+}
+
+#left-nav ul li.on a, #left-nav ul li a:hover { /* 选择当前菜单项链接，选择鼠标经过的菜单项链接 */
+    background: #2A91D3 url(../imgs/smallarrow_hover.png) no-repeat 8px 50%; /* 设置背景颜色和图片 */
+    color: #EEE; /* 设置链接文本颜色 */
+    border: 1px solid #F91; /* 设置超链接边框 */
+}
+
+/* 右侧区域快捷菜单设置 */
+#right-nav ul { /* 选择右侧区域快捷菜单ul列表 */
+    font-size: 12px; /* 设置字体大小为12px */
+    height: 32px; /* 设置高度为28px */
+    line-height: 32px; /* 设置行高为28px */
+    border-bottom: 1px solid #E0C21D; /* 设置底部边框 */
+}
+#right-nav ul li { /* 选择右侧快捷菜单列表项 */
+    float: right; /* 设置向右浮动 */
+    padding: 0px 12px; /* 设置内边距上下为0px，左右为12px */
+    background: url(../imgs/line.png) no-repeat center right; /* 设置垂直分割线背景图片 */
+}
+#right-nav li a:hover { /* 当鼠标经过快捷菜单链接 */
+    color: #F4A; /* 设置链接颜色 */
+}
+
+/* 功能操作标题样式设置 */
+.operation { /* 选择功能操作标题div */
+    padding: 10px 0px; /* 设置内边距上下为10px，左右为0px */
+    border-bottom: 1px dotted #EDE; /* 设置底部边框 */
+    font-weight: bold; /* 设置字体加粗显示 */
+}
+
+/* 说明性文本样式设置 */
+.info { /* 选择类info */
+    padding: 10px 0px; /* 设置内边距 */
+}
+.info p { /* 选择段落 */
+    font-size: 12px; /* 设置字体大小 */
+    color: #444; /* 设置字体颜色 */
+    line-height: 180%; /* 设置行高 */
+    text-align: justify; /* 设置文本对齐方式为两端对齐 */
+}
+
+/* 表单样式设置 */
+.form-area { /* 选择form-area类元素 */
+    padding: 10px 0px; /* 设置内边距上下为10px，左右为0px */
+    font-family: "微软雅黑"; /* 设置字体 */
+    font-size: 12px; /* 设置字体大小 */
+}
+.row { /* 选择row类元素 */
+    display: flex; /* 设置弹性布局 */
+    align-items: center; /* 元素垂直居中 */
+
+}
+.row > div.label { /* 选择row中label类的div元素 */
+    width: 100px; /* 设置宽度为100px */
+    text-align: right; /* 设置文本对齐方式为居右对齐 */
+    font-weight: bold; /* 设置字体加粗显示 */
+}
+.row > .item { /* 选择row中item类元素 */
+    flex: 1; /* 宽度等分 */
+    padding: 5px 0px; /* 设置内边距 */
+}
+div.hint { /* 选择hint类的div元素 */
+    color: #ff8e06; /* 设置文本颜色 */
+    font-weight: bold; /* 设置字体加粗显示 */
+}
+.width-half { /* 选择width-half类元素 */
+    width: 50% !important; /* 设置宽度为50% */
+}
+input, select{ /* 选择input元素和select元素 */
+    width: 95%; /* 设置宽度为95% */
+    height: 18px; /* 设置高度为18px */
+    line-height: 18px; /* 设置行高为18px */
+    font-size: 12px; /* 设置字体大小为12px */
+    padding: 2px; /* 设置内边距为2px */
+    box-sizing: content-box; /* 设置为标准盒模型显示 */
+    border: 1px solid #767676; /* 设置边框 */
+}
+input[type='radio'] { /* 选择单选按钮 */
+    display: block; /* 转换为区块 */
+    width: auto; /* 宽度自动 */
+}
+.form-area input[type="radio"] { /* 选择form-area中的单选按钮 */
+    margin: 0px 6px; /* 设置左右外边距为6px */
+}
+.btn-long, .btn-short {	/* 选择按钮类btn-long或btn-short */
+    display: inline-block; /* 转换为内联块 */
+    color: #242; /* 设置文本颜色 */
+    font-size: 12px; /* 设置字体大小为12px */
+    border: none; /* 清除边框 */
+    height: 20px; /* 设置高度为20px */
+    line-height: 20px; /* 设置行高为20px */
+    font-weight: bold;	/* 设置文本加粗 */
+    text-align: center; /* 设置文本对齐方式为居中 */
+}
+.btn-long { /* 选择按钮类btn-long */
+    width: 100px; /* 设置宽度为100px */
+    background: url(../imgs/btn_long.png); /* 设置背景图片 */
+}
+.btn-short { /* 选择按钮类btn-short */
+    width: 70px; /* 设置宽度为100px */
+    background: url(../imgs/btn_short.png); /* 设置背景图片 */
+}
+.btn-short:hover, .btn-long:hover { /* 鼠标经过按钮，鼠标经过button类的链接 */
+    cursor: pointer; /* 设置鼠标形状为手型 */
+    color: #282; /* 设置文本颜色 */
+}
+
+/* 数据表格样式设置 */
+.data-table { /* 选择数据表格类data-table */
+    border-collapse: collapse; /* 合并边框 */
+    margin: 8px 0px; /* 设置上下外边距为8px */
+    width: 100%; /* 设置宽度为100% */
+    border-top: 1px solid #DDD; /* 设置顶部边框 */
+}
+.data-table tr th, .data-table tr td { /* 选择数据表格中标题单元格和内容单元格 */
+    font-size: 12px; /* 设置单元格字体大小 */
+    height: 24px; /* 设置单元格高度为24px */
+    padding: 3px 5px; /* 设置上下内边距为3px，左右内边距为5px */
+    line-height: 24px; /* 设置单元格行高为24px */
+    text-align: left; /* 设置文本对齐方式为居左对齐 */
+    border-bottom: 1px solid #DDD; /* 设置单元格底部边框 */
+    vertical-align: middle; /* 设置单元格内容垂直居中 */
+}
+.data-table tr th {	/* 选择标题单元格 */
+    color: #4A71BE;	/* 设置标题单元格字体颜色 */
+    background: url(../imgs/th_bg.png) repeat-x; /* 设置标题单元格背景图片 */
+    word-break: keep-all; /* 不允许文字跨行 */
+    white-space: nowrap; /* 设置文本不换行 */
+}
+.data-table tr:hover td { /* 鼠标经过表格行时，选择行中所有单元格 */
+    background: #FEFEEE; /* 设置背景颜色 */
+    cursor: pointer; /* 设置鼠标形状为手型 */
+}
+.table-bordered { /* 选择table-bordered类 */
+    border-left: 1px solid #DDD; /* 设置左侧边框 */
+}
+.table-bordered tr th, .table-bordered tr td { /* 选择table-bordered类中的单元格 */
+    border-right: 1px solid #DDD; /* 设置右侧边框 */
+}
+/* 数据分页导航样式设置 */
+.page-nav { /* 选择page-nav类 */
+    height: 28px; /* 设置高度为28px */
+    line-height: 28px; /* 设置行高为28px */
+    font-family: "黑体"; /* 设置字体 */
+    text-align: right; /* 设置文本对齐方式为居右对齐 */
+    font-size: 13px; /* 设置字体大小为13px */
+}
+.page-nav span { /* 选择page-nav类中的span元素 */
+    color: red; /* 设置字体颜色 */
+}
+.page-nav a { /* 选择page-nav类中的链接元素 */
+    color: blue; /* 设置链接颜色 */
+}
+.page-nav a:hover { /* 当鼠标停留在page-nav类中的链接元素上时 */
+    color: #F711EA; /* 设置链接颜色 */
+}
+.page-nav select { /* 选中page-nav类中的select元素 */
+    width: auto; /* 宽度设置为自动 */
+}
+.page-nav input { /* 选中page-nav类中的input元素 */
+    width: 30px; /* 宽度设置为30px */
+}
+
+/* 异常提示页面的样式设置 */
+.tips { /* 选择tips类 */
+    padding-top: 200px; /* 设置上边距为200px */
+    font-size: 28px; /* 设置字体大小为28px */
+    font-weight: bold; /* 设置文本加粗显示 */
+    text-align: center; /* 设置文本对齐方式为居中对齐 */
+}

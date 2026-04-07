@@ -1,0 +1,99 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>报名系统</title>
+    <link rel="stylesheet" type="text/css" href="../assets/css/app.css"/>
+  </head>
+  <body>
+    <section id="header">
+      <span>XXX大学</span>
+      <span>2023年高职升本报名系统</span>
+    </section>
+    <section id="main">
+      <div id="left">
+        <h1>功能导航</h1>
+        <div id="left-area">左侧导航菜单区</div>
+      </div>
+      <div id="right">
+        <h1 id="nav-title">页面功能区标题</h1>
+        <div id="right-area">
+
+          <div class="form-area">
+            <form action="#">
+              <div class="row">
+                <div class="label">用户名：</div>
+                <div class="item"><input type="text"/></div>
+                <div class="item hint">* 用户名为英文字母、下划线或数字组合，长度为6-20位</div>
+              </div>
+              <div class="row">
+                <div class="label">密码：</div>
+                <div class="item"><input type="password"/></div>
+                <div class="item hint">* 密码为英文字母、下划线或数字组合，长度为6-20位</div>
+              </div>
+              <div class="row">
+                <div class="label">姓名：</div>
+                <div class="item"><input type="password"/></div>
+                <div class="item hint">*</div>
+              </div>
+              <div class="row">
+                <div class="label">性别：</div>
+                <div class="item">
+                  <div class="row">
+                    <input type="radio" value="男" name="student_sex" checked><span>男</span>
+                    <input type="radio" value="女" name="student_sex"><span>女</span>
+                  </div>
+                </div>
+                <div class="item hint">*</div>
+              </div>
+              <div class="row">
+                <div class="label">身份证号：</div>
+                <div class="item"><input type="text"/></div>
+                <div class="item hint">*</div>
+              </div>
+              <div class="row">
+                <div class="label">民族：</div>
+                <div class="item">
+                  <select>
+                    <option value="汉" selected>汉</option>
+                    <option value="其他">其他</option>
+                  </select>
+                </div>
+                <div class="item hint">*</div>
+              </div>
+              <div class="row">
+                <div class="label">验证码：</div>
+                <div class="item">
+                  <div class="row">
+                    <input type="text" class="width-half">
+                    <img src="../assets/imgs/code.jpg">
+                  </div>
+                </div>
+                <div class="item hint">* 看不清？点击验证码图片可更换</div>
+              </div>
+              <div class="row">
+                <div class="label"></div>
+                <div class="item">
+                  <button class="btn-long" type="submit">确认注册</button>
+                  <button class="btn-long" type="reset">重置</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        
+        
+        </div>
+      </div>
+    </section>
+    <section id="footer">
+      <span>版权所有 © 2023-2024 津ICP备XXXX号</span>
+      |
+      <span>邮编：300000</span>
+      |
+      <span>地址：XXX市XXX路XXX号</span>
+    </section>
+  </body>
+</html>

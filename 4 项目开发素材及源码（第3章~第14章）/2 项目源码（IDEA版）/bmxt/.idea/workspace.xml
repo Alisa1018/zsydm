@@ -1,0 +1,557 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ArtifactsWorkspaceSettings">
+    <artifacts-to-build>
+      <artifact name="bmxt:war exploded" />
+    </artifacts-to-build>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c97ddb45-2b0d-45c9-a75a-333c22eb602c" name="Default Changelist" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DatabaseView">
+    <option name="SHOW_INTERMEDIATE" value="true" />
+    <option name="GROUP_DATA_SOURCES" value="true" />
+    <option name="GROUP_SCHEMA" value="true" />
+    <option name="GROUP_CONTENTS" value="false" />
+    <option name="SORT_POSITIONED" value="false" />
+    <option name="SHOW_EMPTY_GROUPS" value="false" />
+    <option name="AUTO_SCROLL_FROM_SOURCE" value="false" />
+    <option name="HIDDEN_KINDS">
+      <set />
+    </option>
+    <expand>
+      <path>
+        <item name="Database" type="3277223f:DatabaseStructure$DbRootGroup" />
+        <item name="bmxt@localhost" type="feb32156:DbDataSourceImpl" />
+      </path>
+      <path>
+        <item name="Database" type="3277223f:DatabaseStructure$DbRootGroup" />
+        <item name="bmxt@localhost" type="feb32156:DbDataSourceImpl" />
+        <item name="schemas" type="d4e8921:DatabaseStructure$FamilyGroup" />
+      </path>
+      <path>
+        <item name="Database" type="3277223f:DatabaseStructure$DbRootGroup" />
+        <item name="bmxt@localhost" type="feb32156:DbDataSourceImpl" />
+        <item name="schemas" type="d4e8921:DatabaseStructure$FamilyGroup" />
+        <item name="bmxt: schema" type="76f4a085:MysqlImplModel$Schema" />
+      </path>
+      <path>
+        <item name="Database" type="3277223f:DatabaseStructure$DbRootGroup" />
+        <item name="bmxt@localhost" type="feb32156:DbDataSourceImpl" />
+        <item name="schemas" type="d4e8921:DatabaseStructure$FamilyGroup" />
+        <item name="bmxt: schema" type="76f4a085:MysqlImplModel$Schema" />
+        <item name="site: table" type="285a2a93:MysqlImplModel$Table" />
+      </path>
+    </expand>
+    <select />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="HTML File" />
+        <option value="Class" />
+        <option value="jsf" />
+        <option value="Jsp File" />
+      </list>
+    </option>
+  </component>
+  <component name="JavaeeView">
+    <option name="frameworksView" value="false" />
+    <option name="showModules" value="false" />
+  </component>
+  <component name="LogFilters">
+    <option name="FILTER_ERRORS" value="false" />
+    <option name="FILTER_WARNINGS" value="false" />
+    <option name="FILTER_INFO" value="true" />
+    <option name="FILTER_DEBUG" value="true" />
+    <option name="CUSTOM_FILTER" />
+  </component>
+  <component name="ProjectId" id="2GAEYHdQZNTwjtdnd9j5ouswcqC" />
+  <component name="ProjectViewState">
+    <option name="autoscrollFromSource" value="true" />
+    <option name="flattenPackages" value="true" />
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showExcludedFiles" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="DatabaseDriversLRU" value="mysql" />
+    <property name="DefaultHtmlFileTemplate" value="HTML File" />
+    <property name="Downloaded.Files.Path.Enabled" value="true" />
+    <property name="Repository.Attach.Annotations" value="false" />
+    <property name="Repository.Attach.JavaDocs" value="false" />
+    <property name="Repository.Attach.Sources" value="false" />
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="aspect.path.notification.shown" value="true" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/out/artifacts/bmxt_war_exploded/assets/upload/file" />
+    <property name="project.structure.last.edited" value="Modules" />
+    <property name="project.structure.proportion" value="0.15183868" />
+    <property name="project.structure.side.proportion" value="0.2577031" />
+    <property name="settings.editor.selected.configurable" value="File.Encoding" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="F:\workspace\idea\bmxt\out\artifacts\bmxt_war_exploded\assets\upload\file" />
+      <recent name="F:\workspace\idea\bmxt\web\WEB-INF\lib" />
+      <recent name="F:\workspace\idea\bmxt\web\admin\sys" />
+      <recent name="F:\workspace\idea\bmxt\web\assets\upload\file" />
+      <recent name="F:\workspace\idea\bmxt\out\artifacts\bmxt_war_exploded\assets\imgs" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="cn.bmxt.util" />
+      <recent name="cn.bmxt.controller" />
+      <recent name="cn.bmxt.filter" />
+      <recent name="cn.bmxt.dao.impl" />
+      <recent name="cn.bmxt.dao" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="F:\workspace\idea\bmxt\web\admin\common" />
+      <recent name="F:\workspace\idea\bmxt\web\exception" />
+      <recent name="F:\workspace\idea\bmxt\web" />
+      <recent name="F:\workspace\idea\bmxt\web\layout" />
+      <recent name="F:\workspace\idea\bmxt\src" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Tomcat Server.tomcat9bmxt">
+    <configuration name="JunitTest.test" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="bmxt" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.bmxt.util.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cn.bmxt.util" />
+      <option name="MAIN_CLASS_NAME" value="cn.bmxt.util.JunitTest" />
+      <option name="METHOD_NAME" value="test" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="JunitTest.testDaoFactory" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="bmxt" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.bmxt.util.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cn.bmxt.util" />
+      <option name="MAIN_CLASS_NAME" value="cn.bmxt.util.JunitTest" />
+      <option name="METHOD_NAME" value="testDaoFactory" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="JunitTest.testEncrypt" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="bmxt" />
+      <useClassPathOnly />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.bmxt.util.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cn.bmxt.util" />
+      <option name="MAIN_CLASS_NAME" value="cn.bmxt.util.JunitTest" />
+      <option name="METHOD_NAME" value="testEncrypt" />
+      <option name="TEST_OBJECT" value="method" />
+      <option name="PARAMETERS" value="" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="JunitTest.testR" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="bmxt" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.bmxt.util.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cn.bmxt.util" />
+      <option name="MAIN_CLASS_NAME" value="cn.bmxt.util.JunitTest" />
+      <option name="METHOD_NAME" value="testR" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="tomcat9bmxt" type="#com.intellij.j2ee.web.tomcat.TomcatRunConfigurationFactory" factoryName="Local" APPLICATION_SERVER_NAME="tomcat9bmxt" ALTERNATIVE_JRE_ENABLED="false" nameIsGenerated="true">
+      <option name="UPDATING_POLICY" value="restart-server" />
+      <deployment>
+        <artifact name="bmxt:war exploded">
+          <settings>
+            <option name="CONTEXT_PATH" value="/bmxt" />
+          </settings>
+        </artifact>
+      </deployment>
+      <server-settings>
+        <option name="BASE_DIRECTORY_NAME" value="Unnamed_bmxt" />
+      </server-settings>
+      <predefined_log_file enabled="true" id="Tomcat" />
+      <predefined_log_file enabled="true" id="Tomcat Catalina" />
+      <predefined_log_file id="Tomcat Manager" />
+      <predefined_log_file id="Tomcat Host Manager" />
+      <predefined_log_file id="Tomcat Localhost Access" />
+      <RunnerSettings RunnerId="Debug">
+        <option name="DEBUG_PORT" value="javadebug" />
+      </RunnerSettings>
+      <ConfigurationWrapper VM_VAR="JAVA_OPTS" RunnerId="Cover">
+        <option name="USE_ENV_VARIABLES" value="true" />
+        <STARTUP>
+          <option name="USE_DEFAULT" value="true" />
+          <option name="SCRIPT" value="" />
+          <option name="VM_PARAMETERS" value="" />
+          <option name="PROGRAM_PARAMETERS" value="" />
+        </STARTUP>
+        <SHUTDOWN>
+          <option name="USE_DEFAULT" value="true" />
+          <option name="SCRIPT" value="" />
+          <option name="VM_PARAMETERS" value="" />
+          <option name="PROGRAM_PARAMETERS" value="" />
+        </SHUTDOWN>
+      </ConfigurationWrapper>
+      <ConfigurationWrapper VM_VAR="JAVA_OPTS" RunnerId="Debug">
+        <option name="USE_ENV_VARIABLES" value="true" />
+        <STARTUP>
+          <option name="USE_DEFAULT" value="true" />
+          <option name="SCRIPT" value="" />
+          <option name="VM_PARAMETERS" value="" />
+          <option name="PROGRAM_PARAMETERS" value="" />
+        </STARTUP>
+        <SHUTDOWN>
+          <option name="USE_DEFAULT" value="true" />
+          <option name="SCRIPT" value="" />
+          <option name="VM_PARAMETERS" value="" />
+          <option name="PROGRAM_PARAMETERS" value="" />
+        </SHUTDOWN>
+      </ConfigurationWrapper>
+      <ConfigurationWrapper VM_VAR="JAVA_OPTS" RunnerId="Run">
+        <option name="USE_ENV_VARIABLES" value="true" />
+        <STARTUP>
+          <option name="USE_DEFAULT" value="true" />
+          <option name="SCRIPT" value="" />
+          <option name="VM_PARAMETERS" value="" />
+          <option name="PROGRAM_PARAMETERS" value="" />
+        </STARTUP>
+        <SHUTDOWN>
+          <option name="USE_DEFAULT" value="true" />
+          <option name="SCRIPT" value="" />
+          <option name="VM_PARAMETERS" value="" />
+          <option name="PROGRAM_PARAMETERS" value="" />
+        </SHUTDOWN>
+      </ConfigurationWrapper>
+      <method v="2">
+        <option name="Make" enabled="true" />
+        <option name="BuildArtifacts" enabled="true">
+          <artifact name="bmxt:war exploded" />
+        </option>
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="JUnit.JunitTest.test" />
+      <item itemvalue="JUnit.JunitTest.testDaoFactory" />
+      <item itemvalue="JUnit.JunitTest.testEncrypt" />
+      <item itemvalue="JUnit.JunitTest.testR" />
+      <item itemvalue="Tomcat Server.tomcat9bmxt" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.JunitTest.testR" />
+        <item itemvalue="JUnit.JunitTest.test" />
+        <item itemvalue="JUnit.JunitTest.testEncrypt" />
+        <item itemvalue="JUnit.JunitTest.testDaoFactory" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="ServiceViewManager">
+    <option name="viewStates">
+      <list>
+        <serviceView>
+          <option name="contentProportion" value="0.16774891" />
+          <treeState>
+            <expand>
+              <path>
+                <item name="services root" type="e789fda9:ObjectUtils$Sentinel" />
+                <item name="Tomcat Server" type="7427dc5b:ServiceModel$ServiceGroupNode" />
+              </path>
+            </expand>
+            <select />
+          </treeState>
+        </serviceView>
+      </list>
+    </option>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c97ddb45-2b0d-45c9-a75a-333c22eb602c" name="Default Changelist" comment="" />
+      <created>1665823033424</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1665823033424</updated>
+      <workItem from="1665823040942" duration="4748000" />
+      <workItem from="1665827853503" duration="589000" />
+      <workItem from="1665828459719" duration="7403000" />
+      <workItem from="1665878202754" duration="7383000" />
+      <workItem from="1665912535264" duration="11020000" />
+      <workItem from="1665978156711" duration="12335000" />
+      <workItem from="1666063552115" duration="4023000" />
+      <workItem from="1666088338161" duration="785000" />
+      <workItem from="1666143172970" duration="10544000" />
+      <workItem from="1666179216336" duration="1825000" />
+      <workItem from="1666223401974" duration="8140000" />
+      <workItem from="1666318701938" duration="7432000" />
+      <workItem from="1666742695265" duration="7918000" />
+      <workItem from="1666786061630" duration="2616000" />
+      <workItem from="1666827642013" duration="3496000" />
+      <workItem from="1666943172895" duration="1983000" />
+      <workItem from="1667046444936" duration="18165000" />
+      <workItem from="1667176484528" duration="12057000" />
+      <workItem from="1667205028703" duration="1776000" />
+      <workItem from="1667217119974" duration="4888000" />
+      <workItem from="1667261543987" duration="1654000" />
+      <workItem from="1667348603673" duration="16271000" />
+      <workItem from="1667388256110" duration="7815000" />
+      <workItem from="1667432609582" duration="3736000" />
+      <workItem from="1667520691238" duration="16325000" />
+      <workItem from="1667555063881" duration="8998000" />
+      <workItem from="1667618048468" duration="13907000" />
+      <workItem from="1667733994168" duration="7167000" />
+      <workItem from="1667870873758" duration="18064000" />
+      <workItem from="1668035971452" duration="3122000" />
+      <workItem from="1668126849086" duration="6343000" />
+      <workItem from="1668217104198" duration="16669000" />
+      <workItem from="1668296171466" duration="1259000" />
+      <workItem from="1668297488549" duration="157000" />
+      <workItem from="1668297685735" duration="377000" />
+      <workItem from="1668298103311" duration="11458000" />
+      <workItem from="1668316429487" duration="13875000" />
+      <workItem from="1668466568973" duration="15079000" />
+      <workItem from="1668561339795" duration="260000" />
+      <workItem from="1668562670446" duration="855000" />
+      <workItem from="1668563580058" duration="13088000" />
+      <workItem from="1668670867450" duration="8459000" />
+      <workItem from="1668727969574" duration="20189000" />
+      <workItem from="1668849833274" duration="12760000" />
+      <workItem from="1668907631524" duration="18762000" />
+      <workItem from="1669009355307" duration="11735000" />
+      <workItem from="1669075646044" duration="12834000" />
+      <workItem from="1669161889464" duration="6468000" />
+      <workItem from="1669336022732" duration="13718000" />
+      <workItem from="1669424378726" duration="14193000" />
+      <workItem from="1669505517901" duration="11009000" />
+      <workItem from="1669557717999" duration="4018000" />
+      <workItem from="1669645742983" duration="39176000" />
+      <workItem from="1669852902411" duration="37132000" />
+      <workItem from="1670078706334" duration="16333000" />
+      <workItem from="1670203556978" duration="16356000" />
+      <workItem from="1670282280887" duration="30837000" />
+      <workItem from="1670976513590" duration="11956000" />
+      <workItem from="1671107078705" duration="4255000" />
+      <workItem from="1671158060656" duration="6709000" />
+      <workItem from="1671189758503" duration="48014000" />
+      <workItem from="1671696178555" duration="92267000" />
+      <workItem from="1672303416888" duration="26275000" />
+      <workItem from="1672449978215" duration="42592000" />
+      <workItem from="1672575151790" duration="1309000" />
+      <workItem from="1672709526552" duration="7697000" />
+      <workItem from="1672813406814" duration="5003000" />
+      <workItem from="1672886076172" duration="17757000" />
+      <workItem from="1673509058708" duration="1279000" />
+      <workItem from="1673783925715" duration="8280000" />
+      <workItem from="1673945516275" duration="1276000" />
+      <workItem from="1673959673827" duration="3412000" />
+      <workItem from="1674012380476" duration="10502000" />
+      <workItem from="1674094964307" duration="9884000" />
+      <workItem from="1674607884141" duration="8527000" />
+      <workItem from="1674695551844" duration="10341000" />
+      <workItem from="1674952083786" duration="681000" />
+      <workItem from="1675818758571" duration="1270000" />
+      <workItem from="1675996379797" duration="4177000" />
+      <workItem from="1676184118343" duration="1251000" />
+      <workItem from="1676600024738" duration="608000" />
+      <workItem from="1676772562047" duration="1237000" />
+      <workItem from="1676946394577" duration="1991000" />
+      <workItem from="1677413130146" duration="1906000" />
+      <workItem from="1677502433365" duration="3197000" />
+      <workItem from="1678189381548" duration="1605000" />
+      <workItem from="1678416728068" duration="1926000" />
+      <workItem from="1678601746136" duration="1964000" />
+      <workItem from="1678666477090" duration="6984000" />
+      <workItem from="1678705473616" duration="1242000" />
+      <workItem from="1678843263045" duration="7026000" />
+      <workItem from="1678879540593" duration="2439000" />
+      <workItem from="1678927737948" duration="2962000" />
+      <workItem from="1678950913511" duration="1788000" />
+      <workItem from="1679020844023" duration="4815000" />
+      <workItem from="1679128712837" duration="2490000" />
+      <workItem from="1679187146576" duration="2091000" />
+      <workItem from="1679404418079" duration="3174000" />
+      <workItem from="1679569675660" duration="2825000" />
+      <workItem from="1679705484213" duration="11083000" />
+      <workItem from="1680009204734" duration="914000" />
+      <workItem from="1680402082772" duration="1822000" />
+      <workItem from="1680489320775" duration="4125000" />
+      <workItem from="1680683397770" duration="3683000" />
+      <workItem from="1680916059698" duration="8617000" />
+      <workItem from="1681084512269" duration="2449000" />
+      <workItem from="1681128200894" duration="4878000" />
+      <workItem from="1681300024107" duration="3507000" />
+      <workItem from="1681363403512" duration="7208000" />
+      <workItem from="1681439300924" duration="9181000" />
+      <workItem from="1681549572765" duration="2802000" />
+      <workItem from="1681562500304" duration="6873000" />
+      <workItem from="1681603756647" duration="6243000" />
+      <workItem from="1681692225847" duration="964000" />
+      <workItem from="1681721083976" duration="1305000" />
+      <workItem from="1681910354481" duration="1411000" />
+      <workItem from="1682337495090" duration="6018000" />
+      <workItem from="1686140559078" duration="2191000" />
+      <workItem from="1686485318957" duration="3552000" />
+      <workItem from="1686963102864" duration="3723000" />
+      <workItem from="1686997241043" duration="5332000" />
+      <workItem from="1687691264166" duration="7530000" />
+      <workItem from="1687745002305" duration="12962000" />
+      <workItem from="1687778929910" duration="1352000" />
+      <workItem from="1687827725564" duration="535000" />
+      <workItem from="1687863933847" duration="4947000" />
+      <workItem from="1688038639689" duration="1500000" />
+      <workItem from="1688257540763" duration="7604000" />
+      <workItem from="1688429984575" duration="7847000" />
+      <workItem from="1688621144313" duration="4842000" />
+      <workItem from="1688863389494" duration="12561000" />
+      <workItem from="1688950811622" duration="3659000" />
+      <workItem from="1689031407146" duration="6638000" />
+      <workItem from="1689126158358" duration="8645000" />
+      <workItem from="1689729696194" duration="2722000" />
+      <workItem from="1690351790279" duration="3656000" />
+      <workItem from="1690629882835" duration="3092000" />
+      <workItem from="1690684279042" duration="595000" />
+      <workItem from="1692078011604" duration="2648000" />
+      <workItem from="1692795602570" duration="1581000" />
+      <workItem from="1694753684917" duration="2392000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="1" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="552" y="181" key="#Notifications" timestamp="1687863947120">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state x="552" y="181" key="#Notifications/0.0.1920.1040@0.0.1920.1040" timestamp="1687863947120" />
+    <state x="414" y="178" key="#com.intellij.execution.impl.EditConfigurationsDialog" timestamp="1692795753585">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state x="414" y="178" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.1920.1040@0.0.1920.1040" timestamp="1692795753585" />
+    <state x="740" y="278" key="FileChooserDialogImpl" timestamp="1687828269746">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state x="740" y="278" key="FileChooserDialogImpl/0.0.1920.1040@0.0.1920.1040" timestamp="1687828269746" />
+    <state width="736" height="240" key="GridCell.Tab.0.bottom" timestamp="1692803178053">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="736" height="240" key="GridCell.Tab.0.bottom/0.0.1920.1040@0.0.1920.1040" timestamp="1692803178053" />
+    <state width="736" height="240" key="GridCell.Tab.0.center" timestamp="1692803178053">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="736" height="240" key="GridCell.Tab.0.center/0.0.1920.1040@0.0.1920.1040" timestamp="1692803178053" />
+    <state width="736" height="240" key="GridCell.Tab.0.left" timestamp="1692803178053">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="736" height="240" key="GridCell.Tab.0.left/0.0.1920.1040@0.0.1920.1040" timestamp="1692803178053" />
+    <state width="736" height="240" key="GridCell.Tab.0.right" timestamp="1692803178053">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="736" height="240" key="GridCell.Tab.0.right/0.0.1920.1040@0.0.1920.1040" timestamp="1692803178053" />
+    <state width="736" height="240" key="GridCell.Tab.1.bottom" timestamp="1692803178053">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="736" height="240" key="GridCell.Tab.1.bottom/0.0.1920.1040@0.0.1920.1040" timestamp="1692803178053" />
+    <state width="736" height="240" key="GridCell.Tab.1.center" timestamp="1692803178053">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="736" height="240" key="GridCell.Tab.1.center/0.0.1920.1040@0.0.1920.1040" timestamp="1692803178053" />
+    <state width="736" height="240" key="GridCell.Tab.1.left" timestamp="1692803178053">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="736" height="240" key="GridCell.Tab.1.left/0.0.1920.1040@0.0.1920.1040" timestamp="1692803178053" />
+    <state width="736" height="240" key="GridCell.Tab.1.right" timestamp="1692803178053">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="736" height="240" key="GridCell.Tab.1.right/0.0.1920.1040@0.0.1920.1040" timestamp="1692803178053" />
+    <state width="1537" height="240" key="GridCell.Tab.15.bottom" timestamp="1690629996947">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1537" height="240" key="GridCell.Tab.15.bottom/0.0.1920.1040@0.0.1920.1040" timestamp="1690629996947" />
+    <state width="1537" height="240" key="GridCell.Tab.15.center" timestamp="1690629996947">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1537" height="240" key="GridCell.Tab.15.center/0.0.1920.1040@0.0.1920.1040" timestamp="1690629996947" />
+    <state width="1537" height="240" key="GridCell.Tab.15.left" timestamp="1690629996947">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1537" height="240" key="GridCell.Tab.15.left/0.0.1920.1040@0.0.1920.1040" timestamp="1690629996947" />
+    <state width="1537" height="240" key="GridCell.Tab.15.right" timestamp="1690629996947">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1537" height="240" key="GridCell.Tab.15.right/0.0.1920.1040@0.0.1920.1040" timestamp="1690629996947" />
+    <state width="736" height="240" key="GridCell.Tab.2.bottom" timestamp="1692803178053">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="736" height="240" key="GridCell.Tab.2.bottom/0.0.1920.1040@0.0.1920.1040" timestamp="1692803178053" />
+    <state width="736" height="240" key="GridCell.Tab.2.center" timestamp="1692803178053">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="736" height="240" key="GridCell.Tab.2.center/0.0.1920.1040@0.0.1920.1040" timestamp="1692803178053" />
+    <state width="736" height="240" key="GridCell.Tab.2.left" timestamp="1692803178053">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="736" height="240" key="GridCell.Tab.2.left/0.0.1920.1040@0.0.1920.1040" timestamp="1692803178053" />
+    <state width="736" height="240" key="GridCell.Tab.2.right" timestamp="1692803178053">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="736" height="240" key="GridCell.Tab.2.right/0.0.1920.1040@0.0.1920.1040" timestamp="1692803178053" />
+    <state width="1537" height="240" key="GridCell.Tab.3.bottom" timestamp="1692795697254">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1537" height="240" key="GridCell.Tab.3.bottom/0.0.1920.1040@0.0.1920.1040" timestamp="1692795697254" />
+    <state width="1537" height="240" key="GridCell.Tab.3.center" timestamp="1692795697254">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1537" height="240" key="GridCell.Tab.3.center/0.0.1920.1040@0.0.1920.1040" timestamp="1692795697254" />
+    <state width="1537" height="240" key="GridCell.Tab.3.left" timestamp="1692795697254">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1537" height="240" key="GridCell.Tab.3.left/0.0.1920.1040@0.0.1920.1040" timestamp="1692795697254" />
+    <state width="1537" height="240" key="GridCell.Tab.3.right" timestamp="1692795697254">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1537" height="240" key="GridCell.Tab.3.right/0.0.1920.1040@0.0.1920.1040" timestamp="1692795697254" />
+    <state x="463" y="165" key="SettingsEditor" timestamp="1692088315352">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state x="463" y="165" key="SettingsEditor/0.0.1920.1040@0.0.1920.1040" timestamp="1692088315352" />
+    <state x="0" y="0" key="com.intellij.ide.util.TipDialog" timestamp="1694754065181">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state x="0" y="0" key="com.intellij.ide.util.TipDialog/0.0.1920.1040@0.0.1920.1040" timestamp="1694754065181" />
+    <state x="971" y="230" width="672" height="678" key="search.everywhere.popup" timestamp="1687749613525">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state x="971" y="230" width="672" height="678" key="search.everywhere.popup/0.0.1920.1040@0.0.1920.1040" timestamp="1687749613525" />
+  </component>
+</project>
